@@ -86,6 +86,25 @@
                 transform: translateY(0);
             }
         }
+
+        /* Make book cards equal height so action buttons align in the same row */
+        .book-card {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .book-card > a {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .book-card > a > div:last-child {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex: 1;
+        }
     </style>
 </head>
 
@@ -153,6 +172,127 @@
         </div>
 
         <div id="booksContainer" class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6 lg:gap-8 xl:gap-10">
+              <!-- Full Stack Web Development -->
+            <div class="book-card group cursor-pointer">
+                <a href="Full-Stack-Web-Development-book.php">
+                    <div class="bg-white p-2 sm:p-3 md:p-4 shadow-sm group-hover:shadow-lg md:group-hover:shadow-xl transition-all duration-300 transform group-hover:-translate-y-1 md:group-hover:-translate-y-2 relative">
+                        <div class="aspect-[2/3] overflow-hidden bg-gray-100 relative">
+                            <img src="assets/image/books/Full Stack Web Development p1.png" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-end justify-center pb-2 sm:pb-3 md:pb-4 opacity-0 group-hover:opacity-100">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-2 sm:mt-3 md:mt-4 lg:mt-6 text-center space-y-1 sm:space-y-2 md:space-y-3">
+                        <h3 class="book-title text-xs sm:text-sm md:text-base lg:text-lg font-semibold line-clamp-2">Full Stack Web Development</h3>
+                        <h3 class="book-title text-xs sm:text-sm md:text-base lg:text-lg font-semibold line-clamp-2">Unleashing Machine Learning: From Basics to Innovation</h3>
+                              <p class="book-author text-[10px] sm:text-xs md:text-xs lg:text-xs text-gray-400 tracking-widest">S. Mahesh | V. R. Rejeenth | Jissin Kurien | Arathy Vijayan | Geethu Mohan</p>
+                        <p class="book-price text-xs sm:text-sm md:text-sm lg:text-base text-gray-800 font-bold">₹1126</p>
+                        <div class="flex gap-2 sm:gap-3 pt-1 sm:pt-2 md:pt-3">
+                            <a href="/Full-Stack-Web-Development-book.php"                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   "
+                                class="flex-1 border border-gray-300 px-2 sm:px-3 md:px-4 py-1.5 sm:py-2 md:py-2.5 text-[8px] sm:text-[9px] md:text-xs lg:text-xs uppercase tracking-widest hover:bg-gray-900 hover:text-white hover:border-gray-900 transition-colors rounded text-gray-700">
+                                Read More →
+                            </a>
+                        </div>
+                        
+                    </div>
+                </a>
+            </div>
+                    <!-- Basic Electrical Engineering -->
+            <div class="book-card group cursor-pointer">
+                <a href="Basic-Electrical-Engineering-book.php">
+                    <div class="bg-white p-2 sm:p-3 md:p-4 shadow-sm group-hover:shadow-lg md:group-hover:shadow-xl transition-all duration-300 transform group-hover:-translate-y-1 md:group-hover:-translate-y-2 relative">
+                        <div class="aspect-[2/3] overflow-hidden bg-gray-100 relative">
+                            <img src="assets/image/books/Basic Electrical Engineering book p1.png" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-end justify-center pb-2 sm:pb-3 md:pb-4 opacity-0 group-hover:opacity-100">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-2 sm:mt-3 md:mt-4 lg:mt-6 text-center space-y-1 sm:space-y-2 md:space-y-3">
+                        <h3 class="book-title text-xs sm:text-sm md:text-base lg:text-lg font-semibold line-clamp-2">Basic Electrical Engineering</h3>
+                        <h3 class="book-title text-xs sm:text-sm md:text-base lg:text-lg font-semibold line-clamp-2">Unleashing Machine Learning: From Basics to Innovation</h3>
+                              <p class="book-author text-[10px] sm:text-xs md:text-xs lg:text-xs text-gray-400 tracking-widest">Gayathri Pedda | Yerramsetty Pavani</p>
+                        <p class="book-price text-xs sm:text-sm md:text-sm lg:text-base text-gray-800 font-bold">₹1126</p>
+                        <div class="flex gap-2 sm:gap-3 pt-1 sm:pt-2 md:pt-3">
+                            <a href="/Basic-Electrical-Engineering-book.php"                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   "
+                                class="flex-1 border border-gray-300 px-2 sm:px-3 md:px-4 py-1.5 sm:py-2 md:py-2.5 text-[8px] sm:text-[9px] md:text-xs lg:text-xs uppercase tracking-widest hover:bg-gray-900 hover:text-white hover:border-gray-900 transition-colors rounded text-gray-700">
+                                Read More →
+                            </a>
+                        </div>
+                        
+                    </div>
+                </a>
+            </div>    
+        <!-- Probability and Statistical Analysis -->
+            <div class="book-card group cursor-pointer">
+                <a href="Probability-and-Statistical-Analysis-book.php">
+                    <div class="bg-white p-2 sm:p-3 md:p-4 shadow-sm group-hover:shadow-lg md:group-hover:shadow-xl transition-all duration-300 transform group-hover:-translate-y-1 md:group-hover:-translate-y-2 relative">
+                        <div class="aspect-[2/3] overflow-hidden bg-gray-100 relative">
+                            <img src="assets/image/books/Probability and Statistical Analysis p1.png" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-end justify-center pb-2 sm:pb-3 md:pb-4 opacity-0 group-hover:opacity-100">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-2 sm:mt-3 md:mt-4 lg:mt-6 text-center space-y-1 sm:space-y-2 md:space-y-3">
+                        <h3 class="book-title text-xs sm:text-sm md:text-base lg:text-lg font-semibold line-clamp-2">Probability and Statistical Analysis</h3>
+                        <h3 class="book-title text-xs sm:text-sm md:text-base lg:text-lg font-semibold line-clamp-2">Unleashing Machine Learning: From Basics to Innovation</h3>
+                              <p class="book-author text-[10px] sm:text-xs md:text-xs lg:text-xs text-gray-400 tracking-widest">Dr. K. Sundareswari | Dr. S. Gomathi | Mrs. C. Krishnaveni | Mrs. P. Nirmala</p>
+                        <p class="book-price text-xs sm:text-sm md:text-sm lg:text-base text-gray-800 font-bold">₹1688</p>
+                        <div class="flex gap-2 sm:gap-3 pt-1 sm:pt-2 md:pt-3">
+                            <a href="/Probability-and-Statistical-Analysis-book.php"                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   "
+                                class="flex-1 border border-gray-300 px-2 sm:px-3 md:px-4 py-1.5 sm:py-2 md:py-2.5 text-[8px] sm:text-[9px] md:text-xs lg:text-xs uppercase tracking-widest hover:bg-gray-900 hover:text-white hover:border-gray-900 transition-colors rounded text-gray-700">
+                                Read More →
+                            </a>
+                        </div>
+                        
+                    </div>
+                </a>
+            </div>
+            <!-- Unleashing Machine Learning: From Basics to Innovation -->
+             <div class="book-card group cursor-pointer">
+                    <a href="/Unleashing-Machine-Learning-From-Basics-Karthikeyan-book.php">
+                        <div class="bg-white p-2 sm:p-3 md:p-4 shadow-sm group-hover:shadow-lg md:group-hover:shadow-xl transition-all duration-300 transform group-hover:-translate-y-1 md:group-hover:-translate-y-2 relative">
+                            <div class="aspect-[2/3] overflow-hidden bg-gray-100 relative">
+                                <img src="assets/image/books/Unleashing Machine Learning From Basics Karthikeyan p1.png" class="w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-end justify-center pb-2 sm:pb-3 md:pb-4 opacity-0 group-hover:opacity-100">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-2 sm:mt-3 md:mt-4 lg:mt-6 text-center space-y-1 sm:space-y-2 md:space-y-3">
+                                    <h3 class="book-title text-xs sm:text-sm md:text-base lg:text-lg font-semibold line-clamp-2">Unleashing Machine Learning: From Basics to Innovation</h3>
+                                    <p class="book-author text-[10px] sm:text-xs md:text-xs lg:text-xs text-gray-400 tracking-widest">Dr. K. Karthikeyan  | Dr. A. Muthumari | Dr. P. Uma Maheswari </p>
+                                <p class="book-price text-xs sm:text-sm md:text-sm lg:text-base text-gray-800 font-bold">₹1126</p>
+                                <div class="flex gap-2 sm:gap-3 pt-1 sm:pt-2 md:pt-3">
+                                    <a href="/Unleashing-Machine-Learning-From-Basics-Karthikeyan-book.php"
+                                        class="flex-1 border border-gray-300 px-2 sm:px-3 md:px-4 py-1.5 sm:py-2 md:py-2.5 text-[8px] sm:text-[9px] md:text-xs lg:text-xs uppercase tracking-widest hover:bg-gray-900 hover:text-white hover:border-gray-900 transition-colors rounded text-gray-700">
+                                        Read More →
+                                    </a>
+                                </div>
+                        </div>
+                    </a>
+                </div>
+            <!-- Theoretical Foundations of Computation -->
+               <div class="book-card group cursor-pointer">
+                <a href="/Theoretical-Foundations-of-Computation-book.php">
+                    <div class="bg-white p-2 sm:p-3 md:p-4 shadow-sm group-hover:shadow-lg md:group-hover:shadow-xl transition-all duration-300 transform group-hover:-translate-y-1 md:group-hover:-translate-y-2 relative">
+                        <div class="aspect-[2/3] overflow-hidden bg-gray-100 relative">
+                            <img src="assets/image/books/Theoretical Foundations of Computation p1.png" class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-end justify-center pb-2 sm:pb-3 md:pb-4 opacity-0 group-hover:opacity-100">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-2 sm:mt-3 md:mt-4 lg:mt-6 text-center space-y-1 sm:space-y-2 md:space-y-3">
+                        <h3 class="book-title text-xs sm:text-sm md:text-base lg:text-lg font-semibold line-clamp-2">Theoretical Foundations of Computation</h3>
+                        <p class="book-author text-[10px] sm:text-xs md:text-xs lg:text-xs text-gray-400 tracking-widest">Dr. Kalpana Vivek Metre | Dr. Ranjana Prakash Dahake | Sunita Bhaskar Borse | Manjusha F. Gaikwad </p>
+                        <p class="book-price text-xs sm:text-sm md:text-sm lg:text-base text-gray-800 font-bold">₹1463</p>
+                        <div class="flex gap-2 sm:gap-3 pt-1 sm:pt-2 md:pt-3">
+                            <a href="/Theoretical-Foundations-of-Computation-book.php"
+                                class="flex-1 border border-gray-300 px-2 sm:px-3 md:px-4 py-1.5 sm:py-2 md:py-2.5 text-[8px] sm:text-[9px] md:text-xs lg:text-xs uppercase tracking-widest hover:bg-gray-900 hover:text-white hover:border-gray-900 transition-colors rounded text-gray-700">
+                                Read More →
+                            </a>
+                        </div>
+                    </div>
+                </a>
+            </div>
             <!-- The Journey That Built Me -->
             <div class="book-card group cursor-pointer">
                 <a href="/The-Journey-That-Built-Me-Book.php">
@@ -216,7 +356,7 @@
                         <p class="book-author text-[10px] sm:text-xs md:text-xs lg:text-xs text-gray-400 tracking-widest">Dr. Banoth Ravi Kumar | MR. Guguloth ravinder | Mrs. Jyothi lavudya</p>
                         <p class="book-price text-xs sm:text-sm md:text-sm lg:text-base text-gray-800 font-bold">₹1126</p>
                         <div class="flex gap-2 sm:gap-3 pt-1 sm:pt-2 md:pt-3">
-                            <a href="/Comprehensive-Guide-to-English-Literature-Book.php"
+                            <a href="/Foundation-of-Quantum-Computing-book.php"
                                 class="flex-1 border border-gray-300 px-2 sm:px-3 md:px-4 py-1.5 sm:py-2 md:py-2.5 text-[8px] sm:text-[9px] md:text-xs lg:text-xs uppercase tracking-widest hover:bg-gray-900 hover:text-white hover:border-gray-900 transition-colors rounded text-gray-700">
                                 Read More →
                             </a>
@@ -308,7 +448,7 @@
                         <p class="book-author text-[10px] sm:text-xs md:text-xs lg:text-xs text-gray-400 tracking-widest">V Shanmugasundaram | A.Gowtham</p>
                         <p class="book-price text-xs sm:text-sm md:text-sm lg:text-base text-gray-800 font-bold">₹1336</p>
                         <div class="flex gap-2 sm:gap-3 pt-1 sm:pt-2 md:pt-3">
-                            <a href="/Big-Data-Analytics-Book.php"
+                            <a href="/Big-Data-Analytics-Concepts,Tools-and-Applications.php"
                                 class="flex-1 border border-gray-300 px-2 sm:px-3 md:px-4 py-1.5 sm:py-2 md:py-2.5 text-[8px] sm:text-[9px] md:text-xs lg:text-xs uppercase tracking-widest hover:bg-gray-900 hover:text-white hover:border-gray-900 transition-colors rounded text-gray-700">
                                 Read More →
                             </a>

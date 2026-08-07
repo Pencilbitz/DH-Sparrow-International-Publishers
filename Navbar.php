@@ -64,11 +64,11 @@
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                                 </svg>
                             </button>
-                            <div x-show="open" 
+                            <div x-show="open"
                                  x-transition:enter="transition ease-out duration-200"
                                  x-transition:enter-start="opacity-0 translate-y-2"
                                  x-transition:enter-end="opacity-100 translate-y-0"
-                                 class="absolute left-0 mt-2 w-64 bg-white rounded-2xl shadow-2xl border border-slate-100 overflow-hidden z-50">
+                                 class="absolute left-0 w-64 bg-white rounded-2xl shadow-2xl border border-slate-100 overflow-hidden z-50">
                                 <a href="Book-Publishing-Page.php" class="block px-6 py-4 hover:bg-blue-50 transition text-[11px] font-bold uppercase text-slate-700 hover:text-blue-600 border-b border-slate-50">Book Publishing</a>
                                 <a href="#" class="block px-6 py-4 hover:bg-blue-50 transition text-[11px] font-bold uppercase text-slate-700 hover:text-blue-600 border-b border-slate-50">Academic Research</a>
                                 <a href="#" class="block px-6 py-4 hover:bg-blue-50 transition text-[11px] font-bold uppercase text-slate-700 hover:text-blue-600">Global Consultation</a>
